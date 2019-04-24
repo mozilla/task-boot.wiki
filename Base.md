@@ -2,18 +2,18 @@ A few common arguments and concepts are used by all **TaskBoot** commands
 
 ## Target
 
-TaskBoot cannot do much by itself, it needs some external code (your project !) to build Docker images. We call that the **target**.
+TaskBoot cannot do much by itself, it needs some external code (your project!) to build Docker images. We'll call it the **target**.
 
-You can specify an existing directory with some code to Taskboot, by using `--target=path/to/code` for any command.
+You can specify an existing source code directory by using the `--target=path/to/code` argument for any command.
 
 It can be useful in several cases:
 
-- if you need to make an operation before running taskboot on the source code (building some dependencies for the docker images...)
-- while developing taskboot itself to speed up runtime and avoid retrieving an external project
+- if you need to perform one or more operations before running taskboot on the source code (building some dependencies for the docker images, etc.)
+- while developing taskboot itself to speed-up runtime and avoid retrieving an external project
 
 ### Example
 
-Here is an example task payload to clone manually your repository, run a custom python command, and then execute taskboot
+Here is an example task payload to manually clone your repository, run a custom Python command, and then execute taskboot:
 
 ```yaml
 payload:
@@ -32,16 +32,16 @@ payload:
 
 In most cases you want Taskboot to work on your Git repository, at a specific revision.
 
-You can use the following arguments instead of `--target` to automatically clone and checkout your project's revision:
+You can use the following arguments instead of `--target` to let Taskboot automatically clone and checkout your project's revision:
 
 - `--git-repository=https://github.com/my-project/my-repo.git` or set the environment variable `GIT_REPOSITORY`
 - `--git-revision=deadbeef123` or set the environment variable `GIT_REVISION` (defaults to `master`)
 
-:warning: Only public repositories are supported for now
+:warning: Only public repositories are supported for now.
 
 ### Example
 
-Here is a full example supporting the [multiple events provided by taskcluster-github integration](https://docs.taskcluster.net/docs/reference/integrations/github/taskcluster-yml-v1), cloning your repository at the correct revision for pull request & various pushes.
+Here is a full example supporting the [multiple events provided by taskcluster-github integration](https://docs.taskcluster.net/docs/reference/integrations/github/taskcluster-yml-v1), cloning your repository at the correct revision for pull request and various pushes.
 
 ```yaml
 tasks:
@@ -72,11 +72,11 @@ tasks:
 
 ## Configuration
 
-Taskboot can use a minimal configuration file, mostly used to store credentials that we do not want to expose as CLI args, especially in Taskcluster tasks (remember it's world readable...)
+Taskboot can use a minimal configuration file, mostly used to store credentials that we do not want to expose as CLI args, especially in Taskcluster tasks (remember it is world readable...)
 
 ### Format
 
-The configuration file only supports docker registry credentials for now, under that simple format:
+The configuration file only supports docker registry credentials for now, in this simple format:
 
 ```
 docker:
@@ -89,11 +89,11 @@ docker:
 
 ### From a local file
 
-It should only be used when developing Taskboot itself, or trying your project's workflows.
+It should only be used when developing Taskboot itself, or testing your project's workflows.
 
-By using the option `--config=path/to/config.yml`, you can provide to Taskboot a local file using the above format.
+By using the option `--config=path/to/config.yml`, you can provide a local file to Taskboot, using the above format.
 
-:boom: Avoid using that option with Taskcluster or you'll leak your secrets.
+:boom: Avoid using this option with Taskcluster or you'll leak your secrets.
 
 ### From a Taskcluster secret
 
