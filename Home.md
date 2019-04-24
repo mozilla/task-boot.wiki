@@ -9,4 +9,4 @@ And then dive into all the available commands:
 - [build](Build) to build a single Docker image,
 - [build-compose](BuildCompose) to build several images from a [docker-compose.yml](https://docs.docker.com/compose/overview/) file,
 - [build-hook](BuildHook) to build a [Taskcluster hook](https://docs.taskcluster.net/docs/reference/core/hooks) from a json payload,
-- [push-artifact](PushArtifact) to push previously built images in a Taskcluster task.
+- [push-artifact](PushArtifact) to push images previously built in a dependent Taskcluster task.
