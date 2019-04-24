@@ -16,9 +16,9 @@ Arguments
 Taskcluster integration
 -----------------------
 
-This command needs to find artifact in previous tasks, so you have to setup at least one dependencie towards another task.
+This command needs to find artifact in previous tasks, so you have to setup at least one dependency towards another task.
 
-For example to add a dependencie towards a task with base slug `docker_build`, add the following to your task definition:
+For example to add a dependency towards a task with base slug `docker_build`, add the following to your task definition:
 
 ```
 dependencies:
