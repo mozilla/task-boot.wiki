@@ -1,4 +1,4 @@
-The `push-artifact` command allows you to push previously created images in a Taskcluster task.
+The `push-artifact` command allows you to push images previously built in a Taskcluster task.
 
 It can be used to produce interesting Continous Deployments workflows:
 
