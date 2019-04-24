@@ -1,4 +1,4 @@
-The `build-hook` command allows you to create or update a Taskcluster hook, using a json payload from your target.
+The `build-hook` command allows you to create or update a Taskcluster hook, using a JSON payload from your target.
 
 Arguments
 ---------
@@ -12,14 +12,14 @@ Arguments
 Taskcluster integration
 -----------------------
 
-To create and update a hook, you will need the scope related to your `<hook_group_id>` & `<hook_id>`:
+To create and update a hook, you will need the scope related to your `<hook_group_id>` and `<hook_id>`:
 
  - `hooks:modify-hook:<hook_group_id>/<hook_id>`
 
 Payload format
 --------------
 
-The JSON file to store in your target and use with that command needs to match Taskcluster [createHook](https://docs.taskcluster.net/docs/reference/core/hooks/api#createHook) API.
+The JSON file to store in your target and use with this command needs to match Taskcluster [createHook](https://docs.taskcluster.net/docs/reference/core/hooks/api#createHook) API.
 
 Here is an example payload:
 
