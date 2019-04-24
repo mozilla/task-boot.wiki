@@ -4,7 +4,7 @@ You are supposed to use it through its own Docker image [mozilla/taskboot:latest
 
 Here are the available commands:
 
-- [build](commands/Build) to build a single Docker image,
-- [build-compose](commands/BuildCompose) to build several images from a [docker-compose.yml](https://docs.docker.com/compose/overview/) file,
-- [build-hook](commands/BuildHook) to build a [Taskcluster hook](https://docs.taskcluster.net/docs/reference/core/hooks) from a json payload,
-- [push-artifact](commands/PushArtifact) to push previously built images in a Taskcluster task.
+- [build](Build) to build a single Docker image,
+- [build-compose](BuildCompose) to build several images from a [docker-compose.yml](https://docs.docker.com/compose/overview/) file,
+- [build-hook](BuildHook) to build a [Taskcluster hook](https://docs.taskcluster.net/docs/reference/core/hooks) from a json payload,
+- [push-artifact](PushArtifact) to push previously built images in a Taskcluster task.
