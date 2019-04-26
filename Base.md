@@ -123,3 +123,22 @@ payload:
     - my-project:latest
     - --push
 ```
+
+## Cache
+
+The `img` tool uses a folder to store the different Docker layers needed to build images. By setting that folder to a shared cache across workers, we can speed up significantly image build times.
+
+Taskcluster offers a [cache feature](https://docs.taskcluster.net/docs/manual/using/caching), to enable it on your tasks, you will need the following:
+
+- Choose a unique name for your cache (we'll use `my-project-cache` here)
+- Add the cache scope to your task in `.taskcluster.yml`: for our example it will be `docker-worker:cache:my-project-cache`
+- Declare the cache path in the task's container, by adding the cache in the task payload:
+```yaml
+payload:
+  ...
+  cache:
+    my-project-cache: /path/to/cache
+```
+- Finally use the `--cache` option in your taskboot command: `taskboot --cache=/path/to/cache build Dockerfile`
+
+You can view the [cache usage Pull Request on bugbug](https://github.com/mozilla/bugbug/pull/311/files) where the average build time went from 1h+ to 10 minutes.
