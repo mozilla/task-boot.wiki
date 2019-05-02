@@ -12,6 +12,7 @@ Arguments
 |----------|----------|-------------|---------------|
 | `--task-id` | Optional string, defaults to env variable `TASK_ID` set on Taskcluster | The Taskcluster task id to use for dependent tasks lookups | `deadbeef1234` |
 | `--artifact-filter` | Optional string, defaults to `public/**.tar` | [fnmatch](https://docs.python.org/3.4/library/fnmatch.html#fnmatch.fnmatch) glob expression filtering dependent tasks artifacts to upload | `public/my-project/image*.tar` |
+| `--exclude-filter` | Optional string | [fnmatch](https://docs.python.org/3.4/library/fnmatch.html#fnmatch.fnmatch) glob expression filtering dependent tasks artifacts **NOT** to upload. Can be used in union with `--artifact-filter`  | `public/my-project/image-old-*.tar` |
 
 Taskcluster integration
 -----------------------
