@@ -13,7 +13,6 @@ Arguments
 | `--tag` | Optional multiple strings, defaults to `latest` | Docker tags applied on the built image | `--tag=latest --tag=1.2.3` |
 | `--push` | Boolean switch | Push on the configured repository, using the specified tag with `--tag`| |
 | `--build-arg` | Optional multiple `KEY=VALUE` strings | Build arguments provided to each Docker image built. | `BACKEND_VERSION=1.2.3` |
-| `--service` | Optional multiple strings | Limit the `docker-compose` file processing to those servcies. | `backend` |
 
 
 Taskcluster integration

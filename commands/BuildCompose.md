@@ -15,6 +15,7 @@ Arguments
 | `--build-retries`, `-r` | Optional positive integer, defaults to `3` | Number of times each image build will be retried after a failure (network, ...) | `5` |
 | `--build-arg` | Optional multiple `KEY=VALUE` strings | Build arguments provided to each Docker image built. They need to be namespaced to be efficient across images. | `BACKEND_VERSION=1.2.3` |
 | `--tag` | Optional multiple strings, defaults to `latest` | Docker tags applied on the built image | `--tag=latest --tag=1.2.3` |
+| `--service` | Optional multiple strings | Limit the `docker-compose` file processing to those servcies. | `my-project` |
 
 Taskcluster integration
 -----------------------
