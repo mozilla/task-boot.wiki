@@ -9,8 +9,10 @@ Arguments
 |----------|----------|-------------|---------------|
 | `dockerfile` | Required string | **Dockerfile** path in the target | `Dockerfile` |
 | `--write` | Optional path | Writable path where the built image will be stored as a TAR archive | `/builds/results/image.tar` |
-| `--tag` | Optional string | Docker tag applied on the built image | `myrepo/myproject:latest` |
+| `--image` | Optional string, defaults to randomized `taskboot-XXX` | Docker image name applied on the built image | `my-project/backend` |
+| `--tag` | Optional strings, defaults to `latest` | Docker tags applied on the built image | `--tag=latest --tag=1.2.3` |
 | `--push` | Boolean switch | Push on the configured repository, using the specified tag with `--tag`| |
+| `--build-arg` | Optional strings | Docker build arguments directly passed to the inner build command| `PKG_VERSION=4.5.6` |
 
 
 Taskcluster integration
