@@ -10,7 +10,7 @@ Arguments
 | Argument | Type | Description | Sample values |
 |----------|----------|-------------|---------------|
 | `--compose-file`, `-c` | Optional path, defaults to `docker-compose.yml` | Path to the `docker-compose.yml` file in your target | `path/to/docker-compose.yml` |
-| `--registry` | Optional string | Sets the registry used to tag the images produced. Useful when combining with `push-artifact` | `registry.hub.docker.com` |
+| `--registry` | Optional string, defaults to env variable REGISTRY or `registry.hub.docker.com` if not set | Sets the registry used to tag the images produced. Useful when combining with `push-artifact` | `registry.hub.docker.com` |
 | `--write` | Optional path | Directory where the produced images will be stored as TAR archives. Used for artifacts uploading | `/builds/images/` |
 | `--build-retries`, `-r` | Optional positive integer, defaults to `3` | Number of times each image build will be retried after a failure (network, ...) | `5` |
 | `--build-arg` | Optional multiple `KEY=VALUE` strings | Build arguments provided to each Docker image built. They need to be namespaced to be efficient across images. | `BACKEND_VERSION=1.2.3` |
