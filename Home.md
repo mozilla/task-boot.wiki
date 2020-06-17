@@ -12,3 +12,4 @@ And then dive into all the available commands:
 - [deploy-heroku](DeployHeroku) to deploy on [Heroku](https://www.heroku.com/) a previously built Docker image.
 - [deploy-s3](DeployS3) to deploy on [AWS S3](https://aws.amazon.com/s3/) a previously built frontend (or any other file).
 - [push-artifact](PushArtifact) to push images previously built in a dependent Taskcluster task.
+- [cargo-publish](CargoPublish) to publish a Rust crate on [crates.io](https://crates.io/).
